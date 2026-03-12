@@ -1,0 +1,107 @@
+/* Reset básico */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: #f5f5f5;
+  color: #333;
+}
+
+/* Títulos */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Enlaces del menú */
+p a {
+  margin-right: 10px;
+  text-decoration: none;
+  color: #007bff;
+}
+
+/*
+p a:hover {
+  text-decoration: underline;
+}
+*/
+
+/* Tablas */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th {
+  background: #007bff;
+  color: white;
+  padding: 10px;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+  background: #f0f8ff;
+}
+
+/* Formularios */
+form {
+  /*background: white;*/
+  padding: 20px;
+  border-radius: 6px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+input[type="text"],
+input[type="date"],
+select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Botones */
+button {
+  background: #28a745;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #218838;
+}
+
+/* Botón borrar */
+form button {
+  background: #dc3545;
+}
+
+form button:hover {
+  background: #c82333;
+}
+
+/* Estilo general de enlaces-botón */
+a.btn {
+  display: inline-block;        /* Para poder poner padding y dimensiones */
+  padding: 10px 15px;           /* Espaciado interno */
+  background-color: #007bff;    /* Azul, igual que tus encabezados de tabla */
+  color: white;                 /* Texto blanco */
+  text-decoration: none;        /* Quita subrayado */
+  border-radius: 4px;           /* Bordes redondeados */
+  font-size: 14px;              
+  transition: background 0.2s;  /* Suaviza el efecto hover */
+}
+
+a.btn:hover {
+  background-color: #0056b3;    /* Azul más oscuro al pasar el ratón */
+}
